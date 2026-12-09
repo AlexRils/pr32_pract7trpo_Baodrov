@@ -1,0 +1,42 @@
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.exe
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.deps.json
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.runtimeconfig.json
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.pdb
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov_MarkupCompile.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov_MarkupCompile.lref
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.g.resources
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.AssemblyInfoInputs.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.AssemblyInfo.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.csproj.CoreCompileInputs.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\refint\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.pdb
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.genruntimeconfig.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\ref\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.exe
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.deps.json
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.runtimeconfig.json
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\bin\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.pdb
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov_MarkupCompile.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov_MarkupCompile.lref
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.g.resources
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.AssemblyInfoInputs.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.AssemblyInfo.cs
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.csproj.CoreCompileInputs.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\refint\Pr32_Pract7trpo_Bodrov.dll
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.pdb
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\Pr32_Pract7trpo_Bodrov.genruntimeconfig.cache
+C:\Users\User\wpf\Pr32_Pract7trpo_Bodrov — копия (2)\Pr32_Pract7trpo_Bodrov\obj\Debug\net9.0-windows\ref\Pr32_Pract7trpo_Bodrov.dll
